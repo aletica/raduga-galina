@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Галина Садвакасова-Тарасова — живопись и графика</title>
+<meta name="description" content="Портфолио художницы Галины Садвакасовой-Тарасовой: живопись и графика, Алматы.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f5;--ink:#2d2640;--mute:#6d6680;--line:#e8e0ea;--lilac:#d5c6e5;--pink:#e9c8e3;--apricot:#f3d9b5;--acc:#6f5fa8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.15}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 5vw;background:rgba(251,248,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font:600 22px 'Cormorant Garamond',serif;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:var(--mute);text-decoration:none;font-size:15px}nav a:hover{color:var(--acc)}
+.lang button{border:0;background:none;font:500 13px Inter;color:var(--mute);cursor:pointer;padding:4px 6px}
+.lang button.on{color:var(--acc);border-bottom:2px solid var(--acc)}
+.hero{padding:12vh 5vw 9vh;text-align:center;background:linear-gradient(160deg,var(--lilac),var(--pink) 55%,var(--apricot))}
+.hero h1{font-size:clamp(38px,7vw,76px)}.hero p{margin-top:14px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+section{padding:72px 5vw}h2{font-size:clamp(30px,4vw,44px);margin-bottom:26px}
+.tabs{display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap}
+.tabs button{border:1px solid var(--line);background:#fff;color:var(--mute);font:400 14px Inter;padding:8px 18px;border-radius:99px;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid{columns:260px;column-gap:22px}
+.card{break-inside:avoid;margin:0 0 22px;cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 8px 26px rgba(80,60,120,.14);transform:translateY(-2px)}
+.card img{display:block;width:100%;height:auto}
+.card div{padding:11px 14px 13px}.card h3{font-size:20px}.card small{color:var(--mute);font-size:13px}
+.card span{float:right;font-size:12px;color:var(--acc)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:44px;max-width:1050px;margin:auto}
+.about img{width:100%;border-radius:6px}.about p{margin-bottom:14px}
+.icons{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.icons img{height:110px;width:auto;border-radius:4px}
+.contact{text-align:center}.contact a{color:var(--acc);text-decoration:none;font-size:20px}
+footer{padding:28px 5vw;text-align:center;color:var(--mute);font-size:13px}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(251,248,245,.97);display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+#lb.open{display:flex}#lb img{max-width:92vw;max-height:76vh;object-fit:contain;box-shadow:0 10px 40px rgba(60,40,100,.18)}
+#lb p{margin-top:16px;text-align:center;max-width:720px}#lb b{font:500 24px 'Cormorant Garamond',serif}
+#lb button{position:absolute;border:0;background:none;font-size:38px;color:var(--acc);cursor:pointer;padding:12px}
+#x{top:8px;right:14px}#pv{left:10px;top:45%}#nx{right:10px;top:45%}
+@media(max-width:700px){.about{grid-template-columns:1fr}header{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#top" id="logo"></a>
+<nav><a href="#art" data-t="n_art"></a><a href="#about" data-t="n_about"></a><a href="#contact" data-t="n_contact"></a>
+<span class="lang"><button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="fr">FR</button></span></nav></header>
+<div class="hero" id="top"><h1 id="hname"></h1><p data-t="sub"></p></div>
+<section id="art"><h2 data-t="n_art"></h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></section>
+<section id="about" class="alt"><div class="about"><div><img id="portrait" alt=""></div><div><h2 data-t="n_about"></h2><div id="bio"></div><div class="icons" id="icons"></div></div></div></section>
+<section id="contact" class="contact"><h2 data-t="n_contact"></h2><p><a href="mailto:raduga_galina@mail.ru">raduga_galina@mail.ru</a></p><p><a href="https://instagram.com/galinasadvakassova" target="_blank" rel="noopener">Instagram · @galinasadvakassova</a></p></section>
+<footer>© Галина Садвакасова-Тарасова</footer>
+<div id="lb"><button id="x" aria-label="Close">×</button><button id="pv" aria-label="Prev">‹</button><button id="nx" aria-label="Next">›</button><img id="lbi" alt=""><p id="cap"></p></div>
+<script src="works.js"></script>
+<script>
+var T={
+ru:{name:'Галина Садвакасова-Тарасова',sub:'Живопись · Графика · Алматы',n_art:'Работы',n_about:'Об авторе',n_contact:'Контакты',all:'Все',painting:'Живопись',graphics:'Графика',cm:'см',
+bio:['Родилась 6 января 1957 года в Челябинске, с 1957 года живёт в Алма-Ате (Алматы).','В 1980 году окончила Алма-Атинское художественное училище имени Н. В. Гоголя, в 1991 году — Алма-Атинский театрально-художественный институт имени Т. Жургенева по специальности «декоративно-прикладное искусство».','Работала художником-оформителем и дизайнером, с 2004 года — в дизайн-студии Sadvakassov Design. В 2002–2007 годах участвовала в реставрации икон и иконописи в храме Христа Рождественского в Алматы.','В 2008 и 2018 годах побывала в Канаде (Монреаль, Квебек, Оттава), где изучала музеи и галереи. С 2001 года участвует в городских, республиканских и международных выставках. Работы находятся в галереях и частных коллекциях Казахстана, России и Канады.']},
+en:{name:'Galina Sadvakassova-Tarasova',sub:'Painting · Graphics · Almaty',n_art:'Works',n_about:'About',n_contact:'Contact',all:'All',painting:'Painting',graphics:'Graphics',cm:'cm',
+bio:['Born on 6 January 1957 in Chelyabinsk, she has lived in Alma-Ata (Almaty) since 1957.','She graduated from the Gogol Art College in Alma-Ata in 1980 and from the Zhurgenov Theatre and Art Institute in 1991, specialising in decorative and applied arts.','She has worked as a decorative artist and designer, and since 2004 at the design studio Sadvakassov Design. From 2002 to 2007 she took part in icon restoration and icon painting at the Church of the Nativity of Christ in Almaty.','In 2008 and 2018 she visited Canada (Montreal, Quebec, Ottawa) and studied its museums and galleries. She has exhibited since 2001 in city, national and international shows. Her works are in galleries and private collections in Kazakhstan, Russia and Canada.']},
+fr:{name:'Galina Sadvakassova-Tarassova',sub:'Peinture · Dessin · Almaty',n_art:'Œuvres',n_about:'À propos',n_contact:'Contact',all:'Tout',painting:'Peinture',graphics:'Arts graphiques',cm:'cm',
+bio:['Née le 6 janvier 1957 à Tcheliabinsk, elle vit à Alma-Ata (Almaty) depuis 1957.','Diplômée de l’école d’art Gogol d’Alma-Ata en 1980, puis de l’Institut des arts du théâtre Jourguenev en 1991, en arts décoratifs et appliqués.','Elle a travaillé comme artiste décoratrice et designer, et depuis 2004 au sein du studio Sadvakassov Design. De 2002 à 2007, elle a participé à la restauration d’icônes et à l’iconographie à l’église de la Nativité du Christ d’Almaty.','En 2008 et 2018, elle a séjourné au Canada (Montréal, Québec, Ottawa) pour visiter musées et galeries. Elle expose depuis 2001 dans des salons municipaux, nationaux et internationaux. Ses œuvres figurent dans des galeries et des collections privées au Kazakhstan, en Russie et au Canada.']}};
+var D=window.SITE,W=D.works,L='ru',F='all',cur=[],ci=0,$=function(i){return document.getElementById(i)};
+try{L=localStorage.getItem('lang')||''}catch(e){}
+if(!T[L]){L=(navigator.language||'ru').slice(0,2);if(!T[L])L='ru'}
+function sz(w){if(!w.size)return'';return w.size_unit==='cm'?w.size.replace('.',L==='en'?'.':',')+' '+T[L].cm:w.size}
+function meta(w){return[w.year,w.technique[L],sz(w)].filter(Boolean).join(' · ')}
+function render(){
+ var t=T[L];document.documentElement.lang=L;document.title=t.name+' — '+t.n_art;
+ $('logo').textContent=t.name;$('hname').textContent=t.name;
+ document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t[e.dataset.t]});
+ document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===L)});
+ $('tabs').innerHTML=['all','painting','graphics'].map(function(k){return'<button data-f="'+k+'"'+(F===k?' class="on"':'')+'>'+t[k]+'</button>'}).join('');
+ cur=W.filter(function(w){return F==='all'||w.section===F});
+ $('grid').innerHTML=cur.map(function(w,i){return'<figure class="card" data-i="'+i+'"><img loading="lazy" src="images/'+w.images[0]+'" alt="'+w.title[L].replace(/"/g,'&quot;')+'"><div>'+(w.images.length>1?'<span>+'+(w.images.length-1)+'</span>':'')+'<h3>'+w.title[L]+'</h3><small>'+meta(w)+'</small></div></figure>'}).join('');
+ $('bio').innerHTML=t.bio.map(function(p){return'<p>'+p+'</p>'}).join('');
+ $('portrait').src='images/'+D.extra.about_images[1];$('portrait').alt=t.name;
+ $('icons').innerHTML=D.extra.icons.map(function(f){return'<img loading="lazy" src="images/'+f+'" alt="">'}).join('');
+}
+function show(i,j){ci=i;var w=cur[i];var k=j||0;$('lbi').src='images/'+w.images[k];$('lbi').dataset.k=k;
+ $('cap').innerHTML='<b>'+w.title[L]+'</b><br>'+meta(w)+(w.images.length>1?'<br>'+(k+1)+' / '+w.images.length:'');$('lb').classList.add('open')}
+function step(d){var w=cur[ci],k=+$('lbi').dataset.k+d;
+ if(k>=0&&k<w.images.length)return show(ci,k);
+ var n=(ci+d+cur.length)%cur.length;show(n,d<0?cur[n].images.length-1:0)}
+document.addEventListener('click',function(e){var t=e.target,c=t.closest&&t.closest('.card');
+ if(c)return show(+c.dataset.i);
+ if(t.dataset.l){L=t.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}render()}
+ if(t.dataset.f){F=t.dataset.f;render()}
+ if(t.id==='x'||t.id==='lb')$('lb').classList.remove('open');
+ if(t.id==='pv')step(-1);if(t.id==='nx')step(1)});
+document.addEventListener('keydown',function(e){if(!$('lb').classList.contains('open'))return;
+ if(e.key==='Escape')$('lb').classList.remove('open');if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+render();
+</script>
+</body></html>
