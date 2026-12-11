@@ -6,29 +6,34 @@
 <title>Галина Садвакасова-Тарасова — живопись и графика</title>
 <meta name="description" content="Портфолио художницы Галины Садвакасовой-Тарасовой: живопись и графика, Алматы.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
 <style>
 :root{--bg:#fbf8f5;--ink:#2d2640;--mute:#6d6680;--line:#e8e0ea;--lilac:#d5c6e5;--pink:#e9c8e3;--apricot:#f3d9b5;--acc:#6f5fa8}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:300 17px/1.65 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.15}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:400;line-height:1.2;letter-spacing:-.01em}
 header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 5vw;background:rgba(251,248,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.logo{font:600 22px 'Cormorant Garamond',serif;color:var(--ink);text-decoration:none}
+.logo{font:500 17px Manrope,sans-serif;letter-spacing:.02em;color:var(--ink);text-decoration:none}
 nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 nav a{color:var(--mute);text-decoration:none;font-size:15px}nav a:hover{color:var(--acc)}
-.lang button{border:0;background:none;font:500 13px Inter;color:var(--mute);cursor:pointer;padding:4px 6px}
+.lang button{border:0;background:none;font:500 13px Manrope;color:var(--mute);cursor:pointer;padding:4px 6px}
 .lang button.on{color:var(--acc);border-bottom:2px solid var(--acc)}
-.hero{padding:12vh 5vw 9vh;text-align:center;background:linear-gradient(160deg,var(--lilac),var(--pink) 55%,var(--apricot))}
-.hero h1{font-size:clamp(38px,7vw,76px)}.hero p{margin-top:14px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.hero{position:relative;overflow:hidden;min-height:78vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10vh 6vw;
+background:linear-gradient(rgba(251,248,245,.34),rgba(251,248,245,.34)),url(images/hero.jpg) 70% 30%/cover,#e9c8e3}
+.hero h1{font-size:clamp(34px,6.4vw,84px);font-weight:300;text-shadow:0 1px 24px rgba(255,255,255,.55);letter-spacing:.01em;max-width:14em}
+.hero .rule{width:64px;height:2px;background:var(--acc);margin:28px auto 22px;border-radius:2px}
+.hero p{color:var(--ink);text-shadow:0 1px 14px rgba(255,255,255,.6);letter-spacing:.28em;text-transform:uppercase;font-size:13px;font-weight:400}
+.hero .btn{margin-top:42px;display:inline-block;padding:13px 34px;border:1px solid var(--acc);border-radius:99px;color:var(--acc);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.06em;background:rgba(255,255,255,.7);transition:.2s}
+.hero .btn:hover{background:var(--acc);color:#fff}
 section{padding:72px 5vw}h2{font-size:clamp(30px,4vw,44px);margin-bottom:26px}
 .tabs{display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap}
-.tabs button{border:1px solid var(--line);background:#fff;color:var(--mute);font:400 14px Inter;padding:8px 18px;border-radius:99px;cursor:pointer}
+.tabs button{border:1px solid var(--line);background:#fff;color:var(--mute);font:400 14px Manrope;padding:8px 18px;border-radius:99px;cursor:pointer}
 .tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .grid{columns:260px;column-gap:22px}
 .card{break-inside:avoid;margin:0 0 22px;cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:box-shadow .2s,transform .2s}
 .card:hover{box-shadow:0 8px 26px rgba(80,60,120,.14);transform:translateY(-2px)}
 .card img{display:block;width:100%;height:auto}
-.card div{padding:11px 14px 13px}.card h3{font-size:20px}.card small{color:var(--mute);font-size:13px}
+.card div{padding:11px 14px 13px}.card h3{font-size:18px;font-weight:500}.card small{color:var(--mute);font-size:13px}
 .card span{float:right;font-size:12px;color:var(--acc)}
 .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .about{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:44px;max-width:1050px;margin:auto}
@@ -38,7 +43,7 @@ section{padding:72px 5vw}h2{font-size:clamp(30px,4vw,44px);margin-bottom:26px}
 footer{padding:28px 5vw;text-align:center;color:var(--mute);font-size:13px}
 #lb{position:fixed;inset:0;z-index:20;background:rgba(251,248,245,.97);display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px}
 #lb.open{display:flex}#lb img{max-width:92vw;max-height:76vh;object-fit:contain;box-shadow:0 10px 40px rgba(60,40,100,.18)}
-#lb p{margin-top:16px;text-align:center;max-width:720px}#lb b{font:500 24px 'Cormorant Garamond',serif}
+#lb p{margin-top:16px;text-align:center;max-width:720px}#lb b{font:500 22px Manrope,sans-serif}
 #lb button{position:absolute;border:0;background:none;font-size:38px;color:var(--acc);cursor:pointer;padding:12px}
 #x{top:8px;right:14px}#pv{left:10px;top:45%}#nx{right:10px;top:45%}
 @media(max-width:700px){.about{grid-template-columns:1fr}header{flex-direction:column}}
@@ -48,7 +53,7 @@ footer{padding:28px 5vw;text-align:center;color:var(--mute);font-size:13px}
 <header><a class="logo" href="#top" id="logo"></a>
 <nav><a href="#art" data-t="n_art"></a><a href="#about" data-t="n_about"></a><a href="#contact" data-t="n_contact"></a>
 <span class="lang"><button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="fr">FR</button></span></nav></header>
-<div class="hero" id="top"><h1 id="hname"></h1><p data-t="sub"></p></div>
+<div class="hero" id="top"><h1 id="hname"></h1><div class="rule"></div><p data-t="sub"></p><a class="btn" href="#art" data-t="view"></a></div>
 <section id="art"><h2 data-t="n_art"></h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></section>
 <section id="about" class="alt"><div class="about"><div><img id="portrait" alt=""></div><div><h2 data-t="n_about"></h2><div id="bio"></div><div class="icons" id="icons"></div></div></div></section>
 <section id="contact" class="contact"><h2 data-t="n_contact"></h2><p><a href="mailto:raduga_galina@mail.ru">raduga_galina@mail.ru</a></p><p><a href="https://instagram.com/galinasadvakassova" target="_blank" rel="noopener">Instagram · @galinasadvakassova</a></p></section>
@@ -57,11 +62,11 @@ footer{padding:28px 5vw;text-align:center;color:var(--mute);font-size:13px}
 <script src="works.js"></script>
 <script>
 var T={
-ru:{name:'Галина Садвакасова-Тарасова',sub:'Живопись · Графика · Алматы',n_art:'Работы',n_about:'Об авторе',n_contact:'Контакты',all:'Все',painting:'Живопись',graphics:'Графика',cm:'см',
+ru:{name:'Галина Садвакасова-Тарасова',sub:'Живопись · Графика · Алматы',n_art:'Работы',view:'Смотреть работы',n_about:'Об авторе',n_contact:'Контакты',all:'Все',painting:'Живопись',graphics:'Графика',cm:'см',
 bio:['Родилась 6 января 1957 года в Челябинске, с 1957 года живёт в Алма-Ате (Алматы).','В 1980 году окончила Алма-Атинское художественное училище имени Н. В. Гоголя, в 1991 году — Алма-Атинский театрально-художественный институт имени Т. Жургенева по специальности «декоративно-прикладное искусство».','Работала художником-оформителем и дизайнером, с 2004 года — в дизайн-студии Sadvakassov Design. В 2002–2007 годах участвовала в реставрации икон и иконописи в храме Христа Рождественского в Алматы.','В 2008 и 2018 годах побывала в Канаде (Монреаль, Квебек, Оттава), где изучала музеи и галереи. С 2001 года участвует в городских, республиканских и международных выставках. Работы находятся в галереях и частных коллекциях Казахстана, России и Канады.']},
-en:{name:'Galina Sadvakassova-Tarasova',sub:'Painting · Graphics · Almaty',n_art:'Works',n_about:'About',n_contact:'Contact',all:'All',painting:'Painting',graphics:'Graphics',cm:'cm',
+en:{name:'Galina Sadvakassova-Tarasova',sub:'Painting · Graphics · Almaty',n_art:'Works',view:'View the works',n_about:'About',n_contact:'Contact',all:'All',painting:'Painting',graphics:'Graphics',cm:'cm',
 bio:['Born on 6 January 1957 in Chelyabinsk, she has lived in Alma-Ata (Almaty) since 1957.','She graduated from the Gogol Art College in Alma-Ata in 1980 and from the Zhurgenov Theatre and Art Institute in 1991, specialising in decorative and applied arts.','She has worked as a decorative artist and designer, and since 2004 at the design studio Sadvakassov Design. From 2002 to 2007 she took part in icon restoration and icon painting at the Church of the Nativity of Christ in Almaty.','In 2008 and 2018 she visited Canada (Montreal, Quebec, Ottawa) and studied its museums and galleries. She has exhibited since 2001 in city, national and international shows. Her works are in galleries and private collections in Kazakhstan, Russia and Canada.']},
-fr:{name:'Galina Sadvakassova-Tarassova',sub:'Peinture · Dessin · Almaty',n_art:'Œuvres',n_about:'À propos',n_contact:'Contact',all:'Tout',painting:'Peinture',graphics:'Arts graphiques',cm:'cm',
+fr:{name:'Galina Sadvakassova-Tarassova',sub:'Peinture · Dessin · Almaty',n_art:'Œuvres',view:'Voir les œuvres',n_about:'À propos',n_contact:'Contact',all:'Tout',painting:'Peinture',graphics:'Arts graphiques',cm:'cm',
 bio:['Née le 6 janvier 1957 à Tcheliabinsk, elle vit à Alma-Ata (Almaty) depuis 1957.','Diplômée de l’école d’art Gogol d’Alma-Ata en 1980, puis de l’Institut des arts du théâtre Jourguenev en 1991, en arts décoratifs et appliqués.','Elle a travaillé comme artiste décoratrice et designer, et depuis 2004 au sein du studio Sadvakassov Design. De 2002 à 2007, elle a participé à la restauration d’icônes et à l’iconographie à l’église de la Nativité du Christ d’Almaty.','En 2008 et 2018, elle a séjourné au Canada (Montréal, Québec, Ottawa) pour visiter musées et galeries. Elle expose depuis 2001 dans des salons municipaux, nationaux et internationaux. Ses œuvres figurent dans des galeries et des collections privées au Kazakhstan, en Russie et au Canada.']}};
 var D=window.SITE,W=D.works,L='ru',F='all',cur=[],ci=0,$=function(i){return document.getElementById(i)};
 try{L=localStorage.getItem('lang')||''}catch(e){}
